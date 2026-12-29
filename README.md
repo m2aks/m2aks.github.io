@@ -59,7 +59,7 @@ cd m2aks.github.io
 
 ### Menjalankan Secara Lokal
 ```bash
-git clone https://github.com
+git clone https://github.com/m2aks/m2aks.github.io.git
 cd m2aks.github.io
 # Buka file index.html menggunakan browser pilihan Anda
 ```
